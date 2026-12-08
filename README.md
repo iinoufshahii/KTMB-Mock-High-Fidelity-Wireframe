@@ -1,12 +1,12 @@
 # KTMB Ticket Booking UX Redesign
 
-A university UI/UX course project exploring a clearer, more user-centred redesign of the KTMB train-booking experience in Malaysia. The repository contains high-fidelity screen concepts for a booking journey, from finding a train to reviewing a confirmed booking.
+A university UI/UX course project exploring a clearer, more user-centred redesign of the KTMB train-booking experience in Malaysia. This is the second stage of the project: after creating low-fidelity wireframes, I developed these high-fidelity screen concepts in Figma, covering a booking journey from finding a train to reviewing a confirmed booking.
 
 > **Project scope:** This is a visual design project, not a working ticket-booking application. The screens are mockups and do not connect to KTMB services or process real bookings or payments.
 
 ## About the project
 
-The project involved researching and analysing the existing KTMB booking experience, then redesigning key screens using user experience principles. The goal was to make common tasks easier to understand, reduce unnecessary friction, and keep the flow focused without sacrificing a clear, polished interface.
+The project began with research and analysis of the existing KTMB booking experience, followed by low-fidelity wireframes to explore the structure and flow. These high-fidelity Figma mockups are the next step: they develop that wireframe direction into a more complete visual design using user experience principles. The goal was to make common tasks easier to understand, reduce unnecessary friction, and keep the flow focused without sacrificing a clear, polished interface.
 
 Working on this redesign helped me understand the importance of thinking from a user's perspective: a website should help people reach their goals with as little confusion as possible, while balancing usability and visual design.
 

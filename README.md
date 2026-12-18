@@ -2,6 +2,8 @@
 
 A university UI/UX course project exploring a clearer, more user-centred redesign of the KTMB train-booking experience in Malaysia. This is the second stage of the project: after creating low-fidelity wireframes, I developed these high-fidelity screen concepts in Figma, covering a booking journey from finding a train to reviewing a confirmed booking.
 
+![Scrolling through the high-fidelity KTMB booking screens](docs/demo.gif)
+
 > **Project scope:** This is a visual design project, not a working ticket-booking application. The screens are mockups and do not connect to KTMB services or process real bookings or payments.
 
 ## About the project
